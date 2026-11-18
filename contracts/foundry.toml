@@ -1,0 +1,23 @@
+# BoltRewards: $BOLT reward claims. Libraries are vendored in lib/ (OpenZeppelin, forge-std), so nothing is downloaded.
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.30"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+remappings = [
+  "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+  "forge-std/=lib/forge-std/src/",
+]
+
+[fuzz]
+runs = 512
+
+# The hero contract's implementation from 2.3 (fusion and sacrifice): the IR pipeline and one optimizer run keep it under
+# EIP-170's 24,576 bytes (24,317). Build it with FOUNDRY_PROFILE=hero (scripts/upgrade-wilds-hero.mjs reads that build).
+[profile.hero]
+via_ir = true
+optimizer_runs = 1

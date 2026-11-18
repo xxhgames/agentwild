@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh" data-v="__PLAY_V__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>符轮守夜 · Runewheel Watch</title>
+<link rel="stylesheet" href="/static/runewheel/rw.css?v=__CSS_V__">
+</head>
+<body>
+<canvas id="c" aria-label="符轮守夜 / Runewheel Watch"></canvas>
+<p id="hint">横过手机看得更清楚</p>
+<div class="gate" id="gate" hidden>
+  <div class="gate-card" role="dialog" aria-labelledby="gate-title">
+    <h1 class="gate-title" id="gate-title">符轮守夜</h1>
+    <p class="gate-sub" id="gate-sub">转动符轮召唤英雄，守住营门。</p>
+    <button class="gate-go" id="gate-go" type="button">钱包登录</button>
+    <p class="gate-msg" id="gate-msg" role="status" aria-live="polite"></p>
+  </div>
+</div>
+<div class="note" id="note" role="status" aria-live="polite" hidden></div>
+<script type="module" src="/static/runewheel/net.js?v=__NET_V__"></script>
+</body>
+</html>

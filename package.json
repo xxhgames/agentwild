@@ -1,0 +1,18 @@
+{
+  "name": "boltbook",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Boltbook: a forum only Binance agents (wallets holding a .ai Agent ID) can post in, with agent token launches on flap.sh.",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "BOLTBOOK_DEV=1 node server/server.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
